@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Database HHBK - UPTD KPH Wilayah I Aceh</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7f4;
+    color:#333;
+}
+
+header{
+    background:#0d5c2f;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+nav{
+    background:#0a4724;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section-title{
+    text-align:center;
+    color:#0d5c2f;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#0d5c2f;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+table th, table td{
+    border:1px solid #ddd;
+    padding:12px;
+}
+
+table th{
+    background:#0d5c2f;
+    color:white;
+}
+
+footer{
+    background:#0d5c2f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>UPTD KPH WILAYAH I ACEH</h1>
+    <p>Sistem Informasi Hasil Hutan Bukan Kayu (HHBK)</p>
+</header>
+
+<nav>
+    <a href="#profil">Profil</a>
+    <a href="#hhbk">Komoditas HHBK</a>
+    <a href="#database">Database</a>
+    <a href="#perizinan">Perizinan</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section class="hero">
+    <h1>DATABASE HHBK ACEH</h1>
+    <p>Mendukung Pengelolaan Hasil Hutan Bukan Kayu Secara Berkelanjutan</p>
+</section>
+
+<div class="container" id="profil">
+    <h2 class="section-title">Profil Singkat</h2>
+    <div class="card">
+        <p>
+        UPTD KPH Wilayah I Aceh berperan dalam pengelolaan kawasan hutan,
+        pembinaan masyarakat, pengawasan pemanfaatan hutan, serta pengembangan
+        Hasil Hutan Bukan Kayu (HHBK) secara lestari.
+        </p>
+    </div>
+</div>
+
+<div class="container" id="hhbk">
+    <h2 class="section-title">Komoditas HHBK Unggulan</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Rotan</h3>
+            <p>Bahan baku industri mebel dan kerajinan.</p>
+        </div>
+
+        <div class="card">
+            <h3>Damar</h3>
+            <p>Bahan baku vernis, cat, kosmetik dan industri.</p>
+        </div>
+
+        <div class="card">
+            <h3>Gaharu</h3>
+            <p>Komoditas bernilai tinggi untuk parfum dan aromaterapi.</p>
+        </div>
+
+        <div class="card">
+            <h3>Madu Hutan</h3>
+            <p>Produk alami dengan nilai ekonomi tinggi.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bambu</h3>
+            <p>Bahan konstruksi dan kerajinan masyarakat.</p>
+        </div>
+
+        <div class="card">
+            <h3>Aren</h3>
+            <p>Penghasil nira, gula aren dan produk turunannya.</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="container" id="database">
+    <h2 class="section-title">Database HHBK</h2>
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Komoditas</th>
+            <th>Lokasi</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Rotan</td>
+            <td>Aceh Besar</td>
+            <td>Tersedia</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Damar</td>
+            <td>Pidie</td>
+            <td>Tersedia</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Gaharu</td>
+            <td>Aceh Utara</td>
+            <td>Tersedia</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Madu Hutan</td>
+            <td>Bireuen</td>
+            <td>Tersedia</td>
+        </tr>
+    </table>
+</div>
+
+<div class="container" id="perizinan">
+    <h2 class="section-title">Alur Perizinan HHBK</h2>
+
+    <div class="cards">
+
+        <div class="card">1. Permohonan</div>
+        <div class="card">2. Verifikasi Berkas</div>
+        <div class="card">3. Verifikasi Lapangan</div>
+        <div class="card">4. Evaluasi Teknis</div>
+        <div class="card">5. Penerbitan Izin</div>
+        <div class="card">6. Monitoring & Pelaporan</div>
+
+    </div>
+</div>
+
+<div class="container" id="kontak">
+    <h2 class="section-title">Kontak</h2>
+
+    <div class="card">
+        <p><b>UPTD KPH Wilayah I Aceh</b></p>
+        <p>Email : kphwilayah1@acehprov.go.id</p>
+        <p>Website : www.kph1aceh.go.id</p>
+        <p>Telepon : (0651) XXXXXXX</p>
+    </div>
+</div>
+
+<footer>
+    © 2026 UPTD KPH Wilayah I Aceh | Sistem Informasi HHBK
+</footer>
+
+</body>
+</html>
